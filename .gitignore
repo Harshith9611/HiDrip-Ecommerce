@@ -1,0 +1,38 @@
+# Build output
+target/
+*.war
+*.jar
+*.class
+
+# Properties files with secrets – NEVER commit credentials
+# Sensitive configuration
+src/main/resources/db.properties
+src/main/resources/mail.properties
+src/main/resources/payment.properties
+
+# Environment files
+*.env
+.env.*
+
+# IDE files
+.idea/
+*.iml
+.eclipse/
+.settings/
+.classpath
+.project
+
+# OS files
+.DS_Store
+Thumbs.db
+# Eclipse workspace
+.metadata/
+
+# Database backups
+*.sql
+
+# VS Code
+.vscode/
+
+# Logs
+*.log

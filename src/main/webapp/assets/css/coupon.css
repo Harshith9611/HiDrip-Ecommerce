@@ -1,0 +1,213 @@
+@charset "UTF-8";
+
+/* ==========================================================================
+   COUPON & PROMOTION ENGINE STYLES
+   ========================================================================== */
+
+/* Promo Box Container */
+.promo-container {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px dashed #e5e7eb;
+}
+
+.promo-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #374151;
+    margin-bottom: 12px;
+}
+
+/* Form Layout */
+.promo-form-group {
+    display: flex;
+    gap: 10px;
+}
+
+.promo-input {
+    flex: 1;
+    padding: 10px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: border-color 0.2s;
+}
+
+.promo-input:focus {
+    border-color: #6C4DF6;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(108, 77, 246, 0.15);
+}
+
+.promo-btn {
+    padding: 10px 20px;
+    background: #6C4DF6;
+    color: white;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.2s;
+}
+
+.promo-btn:hover {
+    background: #5b3fe3;
+}
+
+/* Coupon Alert Messages */
+.coupon-alert {
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    animation: slideIn 0.3s ease;
+}
+
+.coupon-alert-success {
+    background-color: #ecfdf5;
+    color: #065f46;
+    border: 1px solid #a7f3d0;
+}
+
+.coupon-alert-error {
+    background-color: #fef2f2;
+    color: #991b1b;
+    border: 1px solid #fca5a5;
+}
+
+/* Applied Badge */
+.applied-coupon-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(108, 77, 246, 0.08);
+    border: 1.5px dashed #6C4DF6;
+    color: #6C4DF6;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 700;
+    margin-top: 15px;
+    width: fit-content;
+}
+
+.remove-coupon-link {
+    color: #ef4444;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 700;
+    margin-left: 5px;
+    transition: color 0.2s;
+}
+
+.remove-coupon-link:hover {
+    color: #dc2626;
+}
+
+/* Breakdown Lines */
+.summary-discount-row {
+    color: #059669 !important;
+    font-weight: 600;
+}
+
+/* Animations */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==========================================================================
+   ADMIN PANEL COUPON MODULE
+   ========================================================================== */
+.admin-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.admin-coupon-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.admin-coupon-modal.show {
+    display: flex;
+}
+
+.modal-content {
+    background: white;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 550px;
+    padding: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    position: relative;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.modal-close {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: none;
+    border: none;
+    font-size: 20px;
+    color: #9ca3af;
+    cursor: pointer;
+}
+
+.modal-close:hover {
+    color: #4b5563;
+}
+
+.status-badge {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.status-active {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.status-inactive {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+/* Responsive adjust */
+@media (max-width: 768px) {
+    .promo-form-group {
+        flex-direction: column;
+    }
+    .promo-btn {
+        width: 100%;
+    }
+}

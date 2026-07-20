@@ -1,0 +1,592 @@
+@charset "UTF-8";
+
+/* ==========================================================================
+   MY ORDERS ENTERPRISE EXPERIENCE STYLESHEET
+   ========================================================================== */
+
+.orders-section {
+    padding: 60px 0;
+    background: linear-gradient(180deg, #f8f9fa 0%, #f3f4f6 100%);
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+.orders-title {
+    font-size: 32px;
+    font-weight: 800;
+    color: #111;
+    margin-bottom: 40px;
+    letter-spacing: -0.5px;
+}
+
+/* ==========================================================================
+   EMPTY ORDERS STATE
+   ========================================================================== */
+
+.empty-orders {
+    background: white;
+    padding: 80px 30px;
+    border-radius: 24px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+    border: 1px solid #e5e7eb;
+}
+
+.empty-orders i {
+    font-size: 70px;
+    color: #6C4DF6;
+    margin-bottom: 25px;
+}
+
+.empty-orders h2 {
+    font-size: 28px;
+    font-weight: 800;
+    color: #1f2937;
+    margin-bottom: 12px;
+}
+
+.empty-orders p {
+    color: #6b7280;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+/* ==========================================================================
+   ORDERS CONTAINER
+   ========================================================================== */
+
+.orders-container-new {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* ==========================================================================
+   ORDER CARD SYSTEM
+   ========================================================================== */
+
+.order-card-new {
+    background: white;
+    border-radius: 20px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.02);
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.order-card-new:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.05);
+}
+
+/* ==========================================================================
+   ORDER SUMMARY HEADER
+   ========================================================================== */
+
+.order-header-new {
+    background: #f9fafb;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 20px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.header-meta-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+}
+
+.meta-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.meta-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: #6b7280;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+}
+
+.meta-val {
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+}
+
+.meta-val.highlight {
+    color: #6C4DF6;
+    font-weight: 800;
+}
+
+.order-id-item {
+    border-left: 1.5px solid #e5e7eb;
+    padding-left: 28px;
+}
+
+/* STATUS BADGES */
+.status-badge-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+.badge-placed{
+
+    background:#EEF2FF;
+    color:#4F46E5;
+
+    border:1px solid #C7D2FE;
+
+}
+
+.badge-pending {
+    background: #fffbeb;
+    color: #b45309;
+    border: 1px solid #fef3c7;
+}
+
+.badge-confirmed {
+    background: #ecfdf5;
+    color: #047857;
+    border: 1px solid #d1fae5;
+}
+
+.badge-packed {
+    background: #faf5ff;
+    color: #6b21a8;
+    border: 1px solid #f3e8ff;
+}
+
+.badge-shipped {
+    background: #eff6ff;
+    color: #1d4ed8;
+    border: 1px solid #dbeafe;
+}
+
+.badge-out-delivery {
+    background: #f5f3ff;
+    color: #4c1d95;
+    border: 1px solid #ede9fe;
+}
+
+.badge-delivered {
+    background: #f0fdf4;
+    color: #15803d;
+    border: 1px solid #dcfce7;
+}
+
+.badge-cancelled {
+    background: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fee2e2;
+}
+
+/* ==========================================================================
+   ORDER ITEMS LIST
+   ========================================================================== */
+
+.order-items-list-new {
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.order-item-new {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 16px;
+    background: #f9fafb;
+    border-radius: 16px;
+    border: 1px solid #f3f4f6;
+    transition: background 0.2s;
+}
+
+.order-item-new:hover {
+    background: #f3f4f6;
+}
+
+.order-item-img-new {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+}
+
+.order-item-info-new {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.order-item-brand-new {
+    font-size: 11px;
+    font-weight: 700;
+    color: #6C4DF6;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.order-item-title-new {
+    font-size: 15px;
+    font-weight: 700;
+    color: #111827;
+    margin: 0;
+}
+
+.order-item-qty-price-new {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 4px;
+}
+
+.qty-label {
+    font-size: 13px;
+    color: #6b7280;
+    font-weight: 500;
+}
+
+.price-val {
+    font-size: 14px;
+    font-weight: 700;
+    color: #111827;
+}
+
+/* WRITE REVIEW ACTION button */
+.btn-review-write-new {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 18px;
+    background: white;
+    color: #6C4DF6;
+    border: 2px solid #6C4DF6;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    transition: all 0.2s ease;
+}
+
+.btn-review-write-new:hover {
+    background: #6C4DF6;
+    color: white;
+    box-shadow: 0 4px 12px rgba(108, 77, 246, 0.15);
+}
+
+.no-items-text {
+    font-size: 14px;
+    color: #6b7280;
+    margin: 0;
+}
+
+/* ==========================================================================
+   ORDER PROGRESS TIMELINE
+   ========================================================================== */
+
+.timeline-container-new {
+    padding: 0 28px 28px 28px;
+    position: relative;
+}
+
+.timeline-track {
+    position: absolute;
+    top: 14px;
+    left: calc(28px + 8%);
+    right: calc(28px + 8%);
+    height: 4px;
+    background: #e5e7eb;
+    border-radius: 2px;
+    z-index: 1;
+}
+
+.timeline-progress-bar {
+    height: 100%;
+    background: #10b981;
+    border-radius: 2px;
+    transition: width 0.4s ease;
+}
+
+.timeline-steps {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    z-index: 2;
+}
+
+.timeline-step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    width: 16.66%;
+    text-align: center;
+}
+
+.step-dot {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: white;
+    border: 2px solid #d1d5db;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #9ca3af;
+    font-size: 12px;
+    transition: all 0.3s;
+}
+
+.step-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: #9ca3af;
+    white-space: nowrap;
+}
+
+/* ACTIVE/COMPLETED TIMELINE STATES */
+.timeline-step.completed .step-dot {
+    background: #10b981;
+    border-color: #10b981;
+    color: white;
+    box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.15);
+}
+
+.timeline-step.completed .step-label {
+    color: #10b981;
+}
+
+/* CANCELLED TIMELINE STATE */
+.cancelled-timeline .cancelled-track-message {
+    background: #fef2f2;
+    border: 1px solid #fee2e2;
+    color: #ef4444;
+    border-radius: 12px;
+    padding: 16px;
+    font-size: 14px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* ==========================================================================
+   DELIVERY ADDRESS BLOCK
+   ========================================================================== */
+
+.order-address-new {
+    margin: 0 28px 28px 28px;
+    background: #f9fafb;
+    border-radius: 16px;
+    padding: 20px;
+    border: 1px solid #f3f4f6;
+}
+
+.address-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+}
+
+.address-label i {
+    color: #6C4DF6;
+}
+
+.address-text {
+    font-size: 14px;
+    color: #374151;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* ==========================================================================
+   CARD ACTION DECKS
+   ========================================================================== */
+
+.order-actions-bar-new {
+    border-top: 1px solid #e5e7eb;
+    padding: 20px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f9fafb;
+}
+
+.actions-left, .actions-right {
+    display: flex;
+    gap: 12px;
+}
+
+.btn-order-action-new {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    font-size: 13px;
+    font-weight: 700;
+    border-radius: 10px;
+    cursor: pointer;
+    text-decoration: none;
+    border: none;
+    transition: all 0.2s;
+    white-space: nowrap;
+}
+
+.btn-view-details-new {
+    background: #6C4DF6;
+    color: white;
+}
+
+.btn-view-details-new:hover {
+    background: #5b3ce3;
+    box-shadow: 0 4px 15px rgba(108, 77, 246, 0.2);
+}
+
+.btn-invoice-disabled-new {
+    background: #e5e7eb;
+    color: #9ca3af;
+    cursor: not-allowed;
+}
+
+.btn-cancel-new {
+    background: #fef2f2;
+    color: #ef4444;
+    border: 1.5px solid #fee2e2;
+}
+
+.btn-cancel-new:hover {
+    background: #ef4444;
+    color: white;
+    border-color: #ef4444;
+    box-shadow: 0 4px 15px rgba(239, 68, 68, 0.15);
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN (TABLETS & PHONES)
+   ========================================================================== */
+
+@media (max-width: 992px) {
+    .order-header-new {
+        padding: 20px;
+    }
+    
+    .order-id-item {
+        border-left: none;
+        padding-left: 0;
+    }
+    
+    .order-items-list-new, 
+    .timeline-container-new, 
+    .order-address-new, 
+    .order-actions-bar-new {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    
+    .order-address-new {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+    
+    .timeline-track {
+        left: calc(20px + 6%);
+        right: calc(20px + 6%);
+    }
+    
+    .step-label {
+        font-size: 9px;
+    }
+}
+
+@media (max-width: 768px) {
+    .orders-title {
+        font-size: 26px;
+        margin-bottom: 30px;
+    }
+    
+    .header-meta-grid {
+        gap: 15px;
+    }
+    
+    .order-item-new {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    
+    .order-item-img-new {
+        width: 100%;
+        height: 160px;
+        object-fit: cover;
+    }
+    
+    .order-item-action-new {
+        width: 100%;
+    }
+    
+    .btn-review-write-new {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    /* Progress timeline stack layout */
+    .timeline-track {
+        display: none;
+    }
+    
+    .timeline-steps {
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-start;
+    }
+    
+    .timeline-step {
+        flex-direction: row;
+        width: 100%;
+        text-align: left;
+        gap: 15px;
+    }
+    
+    .step-label {
+        font-size: 13px;
+    }
+    
+    /* Actions stack */
+    .order-actions-bar-new {
+        flex-direction: column;
+        gap: 12px;
+        align-items: stretch;
+    }
+    
+    .actions-left, .actions-right {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .btn-order-action-new {
+        justify-content: center;
+    }
+}
